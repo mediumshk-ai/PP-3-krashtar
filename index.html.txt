@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ПП-3 Без куратора</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 30px;
+      background: white;
+      color: #764ba2;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      width: 260px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ПП-3 Без куратора</h1>
+  <p>Добро пожаловать, коллеги 👋</p>
+  <a href="#about" class="btn">Начать</a>
+</header>
+
+<section id="about">
+  <h2>О проекте</h2>
+  <p>
+    Это пространство для самостоятельной работы и общения.
+    Здесь каждый может делиться опытом, задавать вопросы и развиваться без куратора.
+  </p>
+</section>
+
+<section>
+  <h2>Что здесь есть</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Общение</h3>
+      <p>Обсуждения и обмен опытом</p>
+    </div>
+
+    <div class="card">
+      <h3>Саморазвитие</h3>
+      <p>Обучение без ограничений</p>
+    </div>
+
+    <div class="card">
+      <h3>Поддержка</h3>
+      <p>Помощь и совместное решение задач</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Присоединяйтесь</h2>
+  <p>Начните прямо сейчас 🚀</p>
+  <a href="#" class="btn">Войти</a>
+</section>
+
+<footer>
+  <p>© 2026 ПП-3 Без куратора</p>
+</footer>
+
+</body>
+</html>
